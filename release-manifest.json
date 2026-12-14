@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "release": "cc-db65-20261214-local-2",
+  "release": "cc-db66-20261214-local-1",
   "kind": "candidate",
   "githubBaseCommit": "653a9f2f7297865bd0512c837109c58b5aeb6ba3",
   "project": "cyber-care-pwa",
@@ -73,7 +73,7 @@
     },
     {
       "path": "dist/runtime-config.js",
-      "sha256": "0de333f975c66cb20373aacd49415164dd4a0d5d2771784a169ccce7cecbe8fa"
+      "sha256": "0de1672bc2b35a6afb3b9b7253d4937966229e870773a673dd15be8c862046b9"
     },
     {
       "path": "dist/safe-storage.js",
@@ -105,7 +105,7 @@
     },
     {
       "path": "dist/sw.js",
-      "sha256": "8c095bb96d0ca2f1dec4f530940b9dc05f725fcd1f8faf535b9b654185a0bc41"
+      "sha256": "bbe2fcac25349e0305b501fd1432654bff4e799e5477201f2b59bd10ced2d7f2"
     },
     {
       "path": "functions/api/security/[[path]].js",
@@ -113,7 +113,7 @@
     },
     {
       "path": "functions/api/security/_manual-incidents.js",
-      "sha256": "1817f1de7efc75716e01249c2947bec762930a9b93a2099e44a7dbb041be9e6a"
+      "sha256": "084d8b547a3a2ffc0e673c7b775aeb9a6074698ec9dd76bc002fcaa3c39ecc75"
     },
     {
       "path": "verify-release.cjs",
