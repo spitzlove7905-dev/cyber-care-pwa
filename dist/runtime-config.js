@@ -1,1 +1,1 @@
-window.CCConfig=Object.freeze({"mode":"production","enabled":true,"allowedOrigins":["https://cyber-care-pwa.pages.dev"],"databaseName":"cyber-care-safe-v1","draftKey":"cc-consultation-safe-v1","enableSW":true,"release":"cc-gsc-20261030-local-1"});
+window.CCConfig=Object.freeze({"mode":"production","enabled":true,"allowedOrigins":["https://cyber-care-pwa.pages.dev"],"databaseName":"cyber-care-safe-v1","draftKey":"cc-consultation-safe-v1","enableSW":true,"release":"cc-db34-20261214-local-1"});
