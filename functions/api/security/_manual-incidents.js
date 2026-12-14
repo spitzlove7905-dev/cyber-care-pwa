@@ -998,7 +998,7 @@ export default [
  },
  {
   "id": "57a96bd5e5fbabdd5cfab137dd6bb70f12407f5a68decfb5f90dc5ec450d6488",
-  "eventId": "manual:http://blog.lastpass.com/posts/notice-of-recent-security-incident",
+  "eventId": "manual:https://blog.lastpass.com/posts/notice-of-recent-security-incident",
   "title": "LastPass：顧客のパスワード保管庫データのバックアップがコピーされる",
   "organization": "LastPass",
   "organizationReading": "らすとぱす",
@@ -1022,7 +1022,7 @@ export default [
   "confirmation": "公式一次情報を確認。一般向け選定条件を満たす記事",
   "sources": [
    {
-    "url": "http://blog.lastpass.com/posts/notice-of-recent-security-incident",
+    "url": "https://blog.lastpass.com/posts/notice-of-recent-security-incident",
     "name": "LastPass公式ブログ（2022年12月22日更新）",
     "checkedAt": "2026-11-23"
    }

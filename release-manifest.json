@@ -113,7 +113,7 @@
     },
     {
       "path": "functions/api/security/_manual-incidents.js",
-      "sha256": "6db30aa766ec5421e0fc9d174ebd961b75bab210443b68e70178aaef1bc058a9"
+      "sha256": "84ac7e874d0f80ac0eb0a060a07a5b395cd4a48224d846e48fd38bed7c560fb1"
     },
     {
       "path": "verify-release.cjs",
